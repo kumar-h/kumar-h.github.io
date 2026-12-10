@@ -5,11 +5,6 @@
 </head>
 
 <body>
-
-    <header>
-        <h1>Kumar H.</h1>
-    </header>
-
     <main>
         <section id="about">
             <h2>About</h2>
