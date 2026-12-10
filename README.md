@@ -44,3 +44,11 @@ Working ad an Assistant Professor at SRM Institute of Science and Technology (De
 
 </body>
 </html>
+---
+---
+
+@import "{{ site.theme }}";
+
+.footer {
+  display: none;
+}
