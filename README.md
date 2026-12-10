@@ -19,7 +19,7 @@
             <p>
                A Computer Science and Engineering master's degree (M.Tech.) holder from Pondicherry University, with another master's degree (M.Sc.) in Information Technology from Babasaheb Bhimrao Ambedkar University (BBAU), Lucknow.
 
-Working ad an Assistant Professor at SRM Institute of Science and Technology (Deemed to be University u/s 3 of UGC Act 1956)'s Delhi-NCR Campus, Modinagar, Ghaziabad (U.P.). Was teaching BTech and MCA students at as an Assistant Professor at SRM University, Sonepat, Haryana (a state private university) earlier.
+Working ad an Assistant Professor at SRM Institute of Science and Technology (Deemed to be University u/s 3 of UGC Act 1956)'s Delhi-NCR Campus, Modinagar, Ghaziabad (U.P.). Was teaching BTech and MCA students as an Assistant Professor at SRM University, Sonepat, Haryana (a state private university) earlier.
             </p>
 
             <p>
